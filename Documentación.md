@@ -13,6 +13,10 @@ Al principio se llegaron a tener problemas al instalar JAVAFX, ya que se tienen 
 
 Se comienza a trabajar en la segunda ventana, la cual va a ser la ventana del juego. El primer paso fue crear las casillas como una lista doblemente enlazada. Se investigó bien sobre las listas y se puso en practica para ver cómo funcionaban. Seguido, se agregaron botones para el control de los dados y se comenzó a trabajar en el uso de Math.random() para el funcionamiento del dado, el ordenamiento de la lista para las casillas y los números enteros para el reto matemático. Se decide empezar a crear el servidor-cliente pero hubieron problemas y no lográbamos crear una conexión peer to peer, tuvimos que instalar unas librerías para que funcionara sin errores.
 
+El icono del jugador va a ser una bola azul o una bola roja, el cual va a ir mostrando la posición de cada jugador en el tablero. Para lograr el movimiento se crearon un objeto en cada casilla que va va a ser visible o invisible dependiendo de la posición del jugador. Hubieron varios problemas al lograr mostrar la posición del jugador porque al caer en casillas trampa o casillas túnel, mostraba la posición al caer en la casilla y la posición actual, entonces se tuvieron que crear varias validaciones para solucionar ese problema.
+
+
+
 
 
 **Diagrama de clases**
