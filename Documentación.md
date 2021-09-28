@@ -15,6 +15,8 @@ Se comienza a trabajar en la segunda ventana, la cual va a ser la ventana del ju
 
 El icono del jugador va a ser una bola azul o una bola roja, el cual va a ir mostrando la posición de cada jugador en el tablero. Para lograr el movimiento se crearon un objeto en cada casilla que va va a ser visible o invisible dependiendo de la posición del jugador. Hubieron varios problemas al lograr mostrar la posición del jugador porque al caer en casillas trampa o casillas túnel, mostraba la posición al caer en la casilla y la posición actual, entonces se tuvieron que crear varias validaciones para solucionar ese problema.
 
+D
+
 
 
 
