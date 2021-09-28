@@ -22,7 +22,7 @@ D
 
 
 **Diagrama de clases**
-![](https://github.com/Allan19Prieto/Math-Socket/blob/master/MathSocket.pdf)
+![](https://github.com/Allan19Prieto/Math-Socket/blob/master/MathSocket.png)
 
 **Seccion de códigos importantes**
 
